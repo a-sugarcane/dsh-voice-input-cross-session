@@ -2,7 +2,16 @@
   "name": "@local/voice-focus-guard",
   "version": "1.3.0",
   "private": true,
-  "description": "Keeps DeepSeek's built-in voice input recording across window and conversation switches, then inserts the transcript into the original draft.",
+  "description": "DeepSeek Harness (DSH) voice input cross-session continuity: uninterrupted recording across conversation and window switches, with the transcript inserted into the original draft.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a-sugarcane/dsh-voice-input-cross-session.git"
+  },
+  "homepage": "https://github.com/a-sugarcane/dsh-voice-input-cross-session#readme",
+  "bugs": {
+    "url": "https://github.com/a-sugarcane/dsh-voice-input-cross-session/issues"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js",

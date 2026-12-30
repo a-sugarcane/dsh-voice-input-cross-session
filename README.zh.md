@@ -1,12 +1,14 @@
-# 语音录音防中断
+# DSH 语音输入 · 跨对话续录
 
-让 DeepSeek 桌面版自带的语音输入在**切换窗口、切换对话（Session）**时继续录音，并在识别完成后把文字送回发起录音的那条对话草稿。
+**DSH 语音输入跨对话续录**：让 DeepSeek Harness Desktop（DSH）自带的语音输入在**切换对话（Session）、切换窗口或最小化后继续录音**（跨会话续录 / 后台听写），并在识别完成后把文字送回发起录音的那条对话草稿，不自动发送。
+
+检索词：跨对话续录、跨会话续录、DeepSeek Harness 语音输入、DSH 语音输入、切换对话不打断、切换窗口录音不中断、后台听写、语音输入持久化、回填原对话草稿；English: cross-session voice input, voice input persistence, uninterrupted dictation, background dictation.
 
 ## 安装
 
 需要 DeepSeek Harness Desktop `0.4.0-rc.2`，并保持官方「语音输入」Bundle 启用。
 
-1. 从 [最新 Release](https://github.com/a-sugarcane/dsh-voice-focus-guard/releases/latest) 下载 `voice-focus-guard-1.3.0.zip` 和 `voice-focus-guard-1.3.0.zip.sha256`。
+1. 从 [最新 Release](https://github.com/a-sugarcane/dsh-voice-input-cross-session/releases/latest) 下载 `voice-focus-guard-1.3.0.zip` 和 `voice-focus-guard-1.3.0.zip.sha256`。
 2. 核对 SHA-256 后解压到长期保留的目录，例如 `~/DSH-Plugins/voice-focus-guard`。
 3. 在 DeepSeek Harness 的插件页选择「添加插件」，选中解压后的 `voice-focus-guard` 文件夹，安装并启用。
 4. 不要移动或删除解压后的源目录：DSH profile 会链接到该目录。更新后若界面未立即生效，请重载或重启 DeepSeek。

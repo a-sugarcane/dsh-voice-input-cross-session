@@ -1,12 +1,14 @@
-# Voice focus guard
+# DSH Voice Input · Cross-Session Continuity
 
-Keeps DeepSeek Desktop's built-in voice input recording across **window switches and conversation (Session) switches**, then returns the transcript to the draft of the conversation where recording started.
+**DSH 语音输入 · 跨对话续录** — keeps DeepSeek Harness Desktop's built-in voice input recording across **window switches and conversation (Session) switches**, then returns the transcript to the draft of the conversation where recording started.
+
+Search terms: cross-session voice input, voice input persistence, uninterrupted dictation, background dictation, continue recording after switching conversation, transcript back to original draft. 中文检索词：DeepSeek Harness 语音输入、DSH 语音输入、跨对话续录、跨会话续录、切换对话不打断、录音不中断、后台听写、回填原对话草稿。
 
 ## Install
 
 Requires DeepSeek Harness Desktop `0.4.0-rc.2` and the official **Voice input** bundle enabled.
 
-1. Download `voice-focus-guard-1.3.0.zip` and `voice-focus-guard-1.3.0.zip.sha256` from the [latest release](https://github.com/a-sugarcane/dsh-voice-focus-guard/releases/latest).
+1. Download `voice-focus-guard-1.3.0.zip` and `voice-focus-guard-1.3.0.zip.sha256` from the [latest release](https://github.com/a-sugarcane/dsh-voice-input-cross-session/releases/latest).
 2. Verify the zip checksum, then extract it to a permanent directory such as `~/DSH-Plugins/voice-focus-guard`.
 3. In DeepSeek Harness, open the Plugins page, choose **Add plugin**, and select the extracted `voice-focus-guard` folder. Enable it.
 4. Do not move or delete the extracted folder: the profile links to that source directory. Reload or restart DeepSeek if an update is not picked up immediately.
@@ -43,7 +45,7 @@ This plugin does not modify the installed app. It moves the recorder into a plug
 
 ## Turning it off
 
-Disable “Voice focus guard” under Settings → Plugins. Restart DeepSeek once if the change is not picked up immediately.
+Disable the plugin under Settings → Plugins (its in-app label in 1.3.0 is “Voice focus guard” / 「语音录音防中断」). Restart DeepSeek once if the change is not picked up immediately.
 
 ## Compatibility
 
