@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Voice focus guard",
+    "description": "Keeps the built-in voice input recording when you switch to another window or conversation. When recognition finishes, the text is inserted into the original conversation's draft for you to review."
+  }
+}

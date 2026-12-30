@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="13.5" y="4.5" width="9" height="16" rx="4.5" fill="url(#vf-mic)"/>
+  <path d="M9 17.5a9 9 0 0 0 18 0" stroke="#3F6FC4" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 26.5V31" stroke="#3F6FC4" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12.5 31H23.5" stroke="#3F6FC4" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="28.5" cy="27.5" r="4" stroke="#2EA88A" stroke-width="2"/>
+  <circle cx="28.5" cy="27.5" r="1.4" fill="#2EA88A"/>
+  <defs>
+    <linearGradient id="vf-mic" x1="13.5" y1="4.5" x2="22.5" y2="20.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#4D7FE0"/>
+    </linearGradient>
+  </defs>
+</svg>
